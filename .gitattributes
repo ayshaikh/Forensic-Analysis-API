@@ -1,0 +1,13 @@
+# Auto detect text files and normalize line endings to LF
+* text=auto
+
+# Python files
+*.py text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+
+# Binary files
+*.faiss binary
+*.db binary
+*.sqlite binary
+*.sqlite3 binary
